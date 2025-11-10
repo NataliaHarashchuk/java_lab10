@@ -1,0 +1,12 @@
+2025-11-10 16:47:55.740 [main] INFO  org.example.MainI18N -     Програма запущена    
+2025-11-10 16:47:55.755 [main] DEBUG org.example.MainI18N - Локаль встановлено: uk_UA
+2025-11-10 16:48:05.456 [main] DEBUG org.example.MainI18N - Користувач вибрав опцію: 3
+2025-11-10 16:48:05.457 [main] WARN  org.example.MainI18N - Неправильний вибір меню: 3
+2025-11-10 16:48:18.467 [main] DEBUG org.example.MainI18N - Користувач вибрав опцію: 1
+2025-11-10 16:48:18.467 [main] INFO  org.example.MainI18N - Запуск модуля шифрування/дешифрування
+2025-11-10 16:49:59.139 [main] WARN  org.example.MainI18N - Неправильний вибір в меню шифрування: 3
+2025-11-10 16:50:01.586 [main] DEBUG org.example.MainI18N - Користувач вибрав опцію: 2
+2025-11-10 16:50:01.587 [main] INFO  org.example.MainI18N - Відкриття меню вибору мови
+2025-11-10 16:50:05.994 [main] DEBUG org.example.MainI18N - Вибір мови: 2
+2025-11-10 16:50:05.996 [main] DEBUG org.example.MainI18N - Локаль встановлено: en
+2025-11-10 16:50:05.996 [main] INFO  org.example.MainI18N - Мову змінено на: English
